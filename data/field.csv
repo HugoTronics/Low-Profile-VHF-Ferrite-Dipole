@@ -1,0 +1,4 @@
+screen,photo,center_mhz,span_mhz,frequency_mhz,rbw_khz,vbw_khz,db_per_div,reference_dbm,sweep_ms,peak_approx_dbm,background_approx_dbm,position,reading,source,source_dbm,receiver,gain,attenuation,preamp,filter,detector,video_units,position_evidence
+A,12,200,50,215,30,30,10,-10,13,-61,-86,unassigned,visual,SML03,0,BB60C,auto,auto,auto,Flat Top,Average,Power,flat first then reoriented - individual position unknown
+B,36,200,50,215,30,30,10,-10,14,-60,-86,unassigned,visual,SML03,0,BB60C,auto,auto,auto,Flat Top,Average,Power,flat first then reoriented - individual position unknown
+C,17,200,50,215,30,30,10,0,14,-67,-76,ground_plane_towards_source_probable,visual,SML03,0,BB60C,auto,auto,auto,Flat Top,Average,Power,recollection only - no synchronized angle log

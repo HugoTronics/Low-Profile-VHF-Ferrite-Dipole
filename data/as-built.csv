@@ -1,0 +1,9 @@
+parameter,value,unit,basis
+ground_plane_width,1000,mm,builder recollection
+ground_plane_length,1000,mm,builder recollection
+visible_transverse_pairs,5,count,assembly photograph
+housing,black 3D printed parts,,builder recollection and photographs
+ferrite_location,under printed parts,,builder recollection
+outer_copper_span,approx. 600,mm,notebook and photographic estimate
+outer_span_projected_on_plate_26,623,mm,apparent projection from 1000 mm plate
+outer_span_projected_on_plate_37,632,mm,apparent projection from 1000 mm plate

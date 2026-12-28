@@ -1,0 +1,6 @@
+photo,reference,assumption,outer_span_mm,centre_span_mm,body_length_mm,body_width_mm
+26,Screen,"4.3 in active diagonal and square pixels at 800 x 480",599,589,639,135
+26,Enclosure,"130 x 75 mm and extrapolated corner",619,609,660,143
+37,Back left pipe,"Same nominal 100 mm OD as marked support",595,,,
+37,Back right pipe,"Same nominal 100 mm OD as marked support",608,,,
+37,Front right pipe,"100 mm OD. Oblique at frame edge. Sensitivity check only",569,,,
