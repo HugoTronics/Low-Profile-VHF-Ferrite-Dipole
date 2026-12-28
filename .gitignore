@@ -1,0 +1,13 @@
+# Keep working files, original archives and local environments out of the public record.
+/private/
+/raw/
+/originaux-prives/
+*.zip
+*.odt
+*.docx
+*.pptx
+.DS_Store
+Thumbs.db
+__pycache__/
+.venv/
+*.py[cod]
