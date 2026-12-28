@@ -6,7 +6,7 @@ I built a VHF receiving antenna that could sit flat on a metal surface. The ferr
 
 **RF · 3D printing · Fabrication · NanoVNA · Field tests**
 
-[Step-by-step build](docs/construction.md) · [Dimensions](docs/geometry.md) · [Measurements](docs/measurements.md) · [Recorded data](data/)
+[Illustrated article on HugoTronics](https://hugotronics.github.io/vhf-ferrite-dipole/) · [Step-by-step build](docs/construction.md) · [Dimensions](docs/geometry.md) · [Measurements](docs/measurements.md) · [Recorded data](data/)
 
 ## From a flat sheet to a working prototype
 
